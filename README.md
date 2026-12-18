@@ -1,5 +1,3 @@
-![Nilton Freitas Junior — Sistemas de Informação · Tecnologia · Educação](capa2.png)
-
 ## Olá, eu sou o Professor Nilton
 
 Professor de **Sistemas de Informação** na **UEMG Carangola** e de **Análise e Desenvolvimento de Sistemas (ADS)** na **FAMINAS**, em Muriaé. Mestre em **Pesquisa Operacional e Inteligência Computacional**, com mais de 30 anos de ensino superior.

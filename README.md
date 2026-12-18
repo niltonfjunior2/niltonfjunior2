@@ -18,7 +18,6 @@ Gosto de tecnologia que resolve problema de verdade — e de ensinar mostrando o
 - [**Tabela Hash**](https://github.com/niltonfjunior2/tabela_hash), [**Gráfico Burndown**](https://github.com/niltonfjunior2/burndow_chart), [**Calculadora de máscara de rede e hosts**](https://github.com/niltonfjunior2/calcular-mascara-de-rede-e-hosts) e [**Simulador de Criptografia**](https://github.com/niltonfjunior2/simulador_criptografia) — recursos de sala de aula para tornar conceitos abstratos visíveis.
 - [**Pesquisa Operacional**](https://github.com/niltonfjunior2/PesquisaOperacional) e [**Métricas de Software**](https://github.com/niltonfjunior2/metricas-de-software) — ferramentas didáticas das disciplinas.
 
-Também publico templates que outras turmas e instituições reaproveitam, como o [InfoHub UEMG Template](https://github.com/niltonfjunior2/InfoHub-UEMG-Template) e o [InfoHub FAMINAS Template](https://github.com/niltonfjunior2/InfoHub-Faminas-Template).
 
 **Projetos recentes de Extensão Curricularizada**
 

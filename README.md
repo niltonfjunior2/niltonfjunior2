@@ -1,4 +1,4 @@
-![Nilton Freitas Junior — Sistemas de Informação · Tecnologia · Educação](banner.png)
+![Nilton Freitas Junior — Sistemas de Informação · Tecnologia · Educação](capa.png)
 
 ## Olá, eu sou o Professor Nilton
 
